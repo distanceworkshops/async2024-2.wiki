@@ -8,7 +8,7 @@ Perhaps transferring *async2024-2* from its current location within *distancewor
 
 https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository
 
-** Update LT 13/11/24:
+## Update LT 13/11/24:
 
 Yes, I propose we move it to the DistanceDevelopment organization and name it online-course -- this will become its web URL:
 `distancedevelopment.org/online-course`.
